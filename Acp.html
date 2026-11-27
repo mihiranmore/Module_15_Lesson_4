@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calender</title>
+</head>
+<body onload="Calender()">
+    <h3 id="display"></h3>
+
+    <script>
+    
+    function Calender() {
+        var date = new Date();
+        var d = date.getDate();
+        var day = date.getDay();
+        var m = date.getMonth() + 1;
+        var y = date.getFullYear();
+        var Day;
+
+        if (day == 0) {
+            Day = "Sunday";
+        }
+        else if (day == 1) {
+            Day = "Monday";
+        }
+        else if (day == 2) {
+            Day = "Tuesday";
+        }
+        else if (day == 3) {
+            Day = "Wednesday";
+        }
+        else if (day == 4) {
+            Day = "Thursday";
+        }
+        else if (day == 5) {
+            Day = "Friday";
+        }
+        else {
+            Day = "Saturday";
+        }
+
+        var time = d + "/" + m + "/" + y + " - " + Day;
+        document.getElementById("display").innerHTML = time;
+    }
+
+    </script>
+</body>
+</html>
